@@ -1,4 +1,11 @@
-# IoT-projetct
+# Integrantes do Projeto:
+
+# Douglas Silva de Jesus Santos - 202508553619
+# Ariel José Araújo Pereira - 202504611487
+# José Victor Cardoso Nunes - 202303434219
+# Gabriel de Jesus Pereira - 202404093701
+# Isaías Valente dos Santos - 202603565548
+# Alfredo Silva Marques Junior - 202602792974
 
 import network
 import time
